@@ -1,0 +1,6 @@
+{
+  "name": "Aura OS Launcher Simulator",
+  "description": "An incredibly polished, responsive and fully-customizable OS launcher simulator for Desktop PC, Tablet, and Smartphones. Customize wallpapers, custom app shortcuts, dock, and interact with native mini-apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* Glassmorphism Presets */
+.glass-effect {
+  backdrop-filter: blur(20px);
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.glass-light {
+  backdrop-filter: blur(24px);
+  background-color: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* Global Frosted App Gradient Background */
+.frosted-glass-bg {
+  background: radial-gradient(circle at top left, #4f46e5, transparent), radial-gradient(circle at bottom right, #db2777, transparent), #1e1b4b;
+}
+
+/* Custom Animations */
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 0.15;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(1.05);
+  }
+}
+
+.pulse-slow-glow {
+  animation: pulse-slow 8s infinite ease-in-out;
+}
+
+/* Scanline effect for terminal */
+.scanline {
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%, 
+    rgba(0, 0, 0, 0.25) 50%
+  );
+  background-size: 100% 4px;
+}
+
+/* Dragging utility helpers */
+.non-selectable {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Device simulation frames */
+.bezel-pc {
+  box-shadow: 0 0 0 12px #1e293b, 0 15px 50px -10px rgba(0, 0, 0, 0.8);
+}
+
+.bezel-tablet {
+  box-shadow: 0 0 0 14px #0f172a, 0 4px 0 14px #1e293b, 0 20px 40px -15px rgba(0, 0, 0, 0.6);
+}
+
+.bezel-phone {
+  box-shadow: 0 0 0 12px #090d16, 0 25px 60px -20px rgba(0, 0, 0, 0.9);
+}
